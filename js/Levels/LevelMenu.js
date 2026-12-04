@@ -12,13 +12,13 @@ class LevelMenu extends Level {
     initialize() {
         this.game.addSprite(new BackgroundImage(
             "assets/images/background/backgroundMenu/bg.png"));
-        this.game.addSprite(new MenuButton(730, 150,"Start", () => {
+        this.game.addSprite(new MenuButton(730, 250,"Start", () => {
             this.game.changeLevel(LEVELS.STORY);
         }));
-        this.game.addSprite(new MenuButton(590, 370,"Credits", () => {
+        this.game.addSprite(new MenuButton(590, 450,"Credits", () => {
             this.game.changeLevel(LEVELS.CREDITS);
         }));
-        this.game.addSprite(new MenuButton(890, 370,"Sources", () => {
+        this.game.addSprite(new MenuButton(890, 450,"Sources", () => {
             this.game.changeLevel(LEVELS.RESOURCES_1);
         }));
 

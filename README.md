@@ -1,17 +1,17 @@
 <div align="center">
 
-# 🎅 SantaRush 🎄
+# 🎅 BellRush 🎄
 
 **Rescue Santa's stolen Christmas gift!**
 
-[![Play now](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-d42426?style=for-the-badge)](https://issaanita.github.io/SantaRush/)
+[![Play now](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-d42426?style=for-the-badge)](https://issaanita.github.io/bellrush/)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5 Canvas](https://img.shields.io/badge/HTML5-Canvas-E34F26?logo=html5&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-desktop-2e7d32)
-![License](https://img.shields.io/github/license/issaanita/SantaRush)
+![License](https://img.shields.io/github/license/issaanita/bellrush)
 
-<img src="docs/gameplay.gif" alt="SantaRush gameplay" width="720">
+<img src="docs/gameplay.gif" width="720">
 
 </div>
 
